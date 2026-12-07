@@ -6,7 +6,7 @@
 - Default branch: `main`
 - Last push (UTC): `2026-02-08T23:28:23Z`
 - Created (UTC): `2025-12-09T22:01:20Z`
-- Last updated (UTC): `2026-02-08T23:28:26Z`
+- Last updated (UTC): `2026-11-29T21:15:20Z`
 
 ## Summary
 
@@ -14,8 +14,8 @@ t81lib – Balanced-ternary quantization and arithmetic core for AI and quant wo
 
 ## Signals
 
-- Stars: `1`
-- Forks: `0`
+- Stars: `2`
+- Forks: `2`
 - Open issues: `0`
 - Topics: ai, arbitrary-precision, balanced-ternary, big-integer, cpp20, high-assurance, low-level, no-undefined-behavior, performance, quant, quantization, ternary, ternary-arithmetic, ternary-computing, ternary-logic
 - Homepage: https://github.com/t81dev/t81lib
